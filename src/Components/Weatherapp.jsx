@@ -25,7 +25,12 @@ function Weatherapp() {
         description: data.weather[0].description,
       });
     } catch (error) {
-      console.log("error");
+      if (city === "") {
+        alert("Please Enter City Name");
+        return;
+      } else {
+        alert("City Not Found");
+      }
     }
   };
 
@@ -49,12 +54,17 @@ function Weatherapp() {
         </div>
         <div className="weatherinfo">
           <div className="info1">
-            <img src={weatherdata.icon} alt="icon" />
+            <img
+              src={weatherdata.icon}
+              alt="icon"
+              style={{ height: "150px", width: "150px" }}
+            />
             <p>{weatherdata.temp}°C</p>
           </div>
           <div className="info2">
-            <div style={{ display: "flex", gap: "5px" }}>
-              <p>{weatherdata.cityname}</p>,<p>{weatherdata.country}</p>
+            <div style={{ display: "flex", padding: "10px", gap: "5px" }}>
+              <p>{weatherdata.cityname}</p>
+              <p>{weatherdata.country}</p>
             </div>
             <p>{weatherdata.description}</p>
           </div>
