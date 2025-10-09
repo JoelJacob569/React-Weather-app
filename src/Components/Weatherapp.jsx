@@ -62,8 +62,9 @@ function Weatherapp() {
             <p>{weatherdata.temp}°C</p>
           </div>
           <div className="info2">
-            <div style={{ display: "flex", padding: "10px", gap: "5px" }}>
+            <div style={{ display: "flex", gap: "5px" }}>
               <p>{weatherdata.cityname}</p>
+              <p>,</p>
               <p>{weatherdata.country}</p>
             </div>
             <p>{weatherdata.description}</p>
