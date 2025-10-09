@@ -26,7 +26,7 @@ function Login() {
             style={{
               padding: "10px",
               margin: "10px",
-              borderRadius: "5px",
+              borderRadius: "10px",
               border: "1px solid grey",
               width: "80%",
             }}
@@ -40,7 +40,7 @@ function Login() {
             style={{
               padding: "10px",
               margin: "10px",
-              borderRadius: "5px",
+              borderRadius: "10px",
               border: "1px solid grey",
               width: "80%",
             }}
