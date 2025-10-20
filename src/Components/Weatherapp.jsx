@@ -5,7 +5,7 @@ import { FaSearch } from "react-icons/fa";
 function Weatherapp() {
   const [city, setCity] = useState("");
   const [weatherdata, setWeatherdata] = useState({});
-  const appid = "90dcc81046b74a81a5929732742ff7ed";
+  const appid = process.env.REACT_APP_API_KEY;
 
   const handlesearch = async (city) => {
     try {
